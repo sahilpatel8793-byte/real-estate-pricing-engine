@@ -1,0 +1,75 @@
+{
+  "currency": "INR",
+  "rules": [
+    {
+      "id": "FESTIVAL10",
+      "name": "Festival Discount",
+      "type": "discount",
+      "priority": 1,
+      "enabled": true,
+      "discount_type": "percentage",
+      "value": 10,
+      "exclusive_group": null
+    },
+    {
+      "id": "LOYALTY5",
+      "name": "Loyalty Discount",
+      "type": "discount",
+      "priority": 2,
+      "enabled": true,
+      "discount_type": "percentage",
+      "value": 5,
+      "exclusive_group": null
+    },
+    {
+      "id": "VIP_FIXED",
+      "name": "VIP Fixed Discount",
+      "type": "discount",
+      "priority": 3,
+      "enabled": false,
+      "discount_type": "fixed",
+      "value": 10000,
+      "exclusive_group": "customer_tier"
+    },
+    {
+      "id": "TEST5",
+      "name": "Test Discount",
+      "type": "discount",
+      "priority": 99,
+      "enabled": true,
+      "discount_type": "percentage",
+      "value": 5.0,
+      "exclusive_group": "null"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "type": "percentage",
+      "value": 10,
+      "enabled": true,
+      "minimum_purchase": 0
+    },
+    {
+      "code": "SAVE5000",
+      "type": "fixed",
+      "value": 5000,
+      "enabled": true,
+      "minimum_purchase": 100000
+    }
+  ],
+  "gst_slabs": [
+    {
+      "category": "category_1",
+      "rate": 5
+    },
+    {
+      "category": "category_2",
+      "rate": 18
+    },
+    {
+      "category": "exempt",
+      "rate": 0
+    }
+  ]
+}
